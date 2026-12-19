@@ -37,10 +37,12 @@
 
 | Ship Corridors | Water & Lighting | Bulkhead Interiors |
 | :---: | :---: | :---: |
-| ![Corridor Gameplay](screenshots/gameplay-corridor.jpg) | ![Water and Storage Room](screenshots/gameplay-water.jpg) | ![Ship Interior Lighting](screenshots/gameplay-lighting.jpg) |
+| ![Corridor Gameplay](screenshots/gameplay-corridor.jpg) | ![Water and Storage Room](https://github.com/user-attachments/assets/23730350-c5db-430b-a257-6a9d69ea964b) | ![Ship Interior Lighting](https://github.com/user-attachments/assets/ae29c5bd-1f1c-484b-bb08-efe016d32edf)) |
 | <sub>Translucent touch layout with minimap & partner rendering</sub> | <sub>Real-time water leaks, shadows & aiming stance</sub> | <sub>Atmosphere, lighting & textured ship geometry</sub> |
 
----
+
+
+
 
 ## Build Dossier
 
