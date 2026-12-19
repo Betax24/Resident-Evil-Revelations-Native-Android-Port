@@ -98,8 +98,7 @@ Place your legally obtained Switch copy's extracted contents anywhere on **Main 
 
 ```text
 ResidentEvilRevelations/
-├── RomFS/      # Extracted game assets
-├── ExeFS/      # Extracted executable files
+├── RomFS/      # Extracted game assets + Extracted executable files
 └── spv.zip     # External Vulkan shader cache (unpacked automatically)
 ```
 
@@ -109,7 +108,7 @@ ResidentEvilRevelations/
 
 ### 3. Point to Game Data & Boot
 1. Open **Resident Evil Revelations** and grant **All Files Access** when prompted.
-2. Tap **GAME DATA**, browse to your folder containing `RomFS`, `ExeFS`, and `spv.zip`, and confirm selection.
+2. Tap **GAME DATA**, browse to your folder containing `RomFS` and `spv.zip`, and confirm selection.
 3. Return to the menu and hit **PLAY**—shaders unpack automatically on first launch.
 
 > Setup notes, updates, and community help are posted on Telegram: **[t.me/betax2](https://t.me/betax2)**
